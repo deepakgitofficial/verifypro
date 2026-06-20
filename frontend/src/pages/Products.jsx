@@ -89,12 +89,12 @@ export default function Products() {
                 <p className="product-description">{p.description}</p>
               )}
 
-              {p.demo_code && (
+              {/* {p.demo_code && (
                 <div className="product-demo-section">
                   <span className="demo-label">Demo Code</span>
                   <span className="demo-code">{p.demo_code}</span>
                 </div>
-              )}
+              )} */}
 
               <div className="product-actions">
                 {p.demo_code && (
